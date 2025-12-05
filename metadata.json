@@ -1,0 +1,9 @@
+{
+  "name": "Gemini Omniverse",
+  "description": "A comprehensive showcase of Gemini 2.5 and 3.0 capabilities, featuring Live API, Veo Video Generation, High-Fidelity Image Generation, Reasoning, and Multimodal Analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
